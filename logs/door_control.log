@@ -1,0 +1,292 @@
+{"time": "2026-10-14T12:49:17", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-CF6062A7", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T14:00:16", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-075A8DD6", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T14:35:32", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-075A8DD6", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-14T14:35:39", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-CF6062A7", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-14T14:52:54", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-AD49F198", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T14:53:40", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-AD49F198", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-14T15:30:17", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-F615B91A", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T15:30:21", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-3B64ABA2", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T15:30:23", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-D80C8B68", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T15:30:24", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-2F3203ED", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T15:31:19", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-2F3203ED", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-14T15:31:29", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-D80C8B68", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-14T15:31:43", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-3B64ABA2", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-14T15:31:52", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-F615B91A", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-14T15:47:42", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-4331A87D", "source": "EMAIL_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-14T15:57:56", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-4331A87D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T06:54:55", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261015-B20CDA58", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T06:54:56", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-CBD82162", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T06:54:58", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261014-2FA0F22E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T06:55:22", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-2FA0F22E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T06:55:32", "action": "LOCK", "ok": true, "request_no": "SPR-20261014-CBD82162", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T06:55:40", "action": "LOCK", "ok": true, "request_no": "SPR-20261015-B20CDA58", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T10:38:54", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261015-5BF3EEDB", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T10:39:16", "action": "LOCK", "ok": true, "request_no": "SPR-20261015-5BF3EEDB", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T12:57:51", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261015-DA113BD4", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T12:58:24", "action": "LOCK", "ok": true, "request_no": "SPR-20261015-DA113BD4", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T13:24:48", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261015-9FBDED23", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T13:25:19", "action": "LOCK", "ok": true, "request_no": "SPR-20261015-9FBDED23", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T13:28:54", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261015-3CAEEA65", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T13:30:11", "action": "LOCK", "ok": true, "request_no": "SPR-20261015-3CAEEA65", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T13:34:45", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261015-6F9A7C54", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T13:35:06", "action": "LOCK", "ok": true, "request_no": "SPR-20261015-6F9A7C54", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-15T14:39:19", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261015-13990608", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-15T14:40:49", "action": "LOCK", "ok": true, "request_no": "SPR-20261015-13990608", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-16T08:59:19", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261016-2373CF62", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-16T08:59:22", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261016-E7FCA156", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-16T09:20:11", "action": "LOCK", "ok": true, "request_no": "SPR-20261016-2373CF62", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-16T09:20:22", "action": "LOCK", "ok": true, "request_no": "SPR-20261016-E7FCA156", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-16T09:39:32", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261016-F5C6ECB1", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-16T09:42:48", "action": "LOCK", "ok": true, "request_no": "SPR-20261016-F5C6ECB1", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-16T13:12:18", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261016-71D54288", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-16T13:14:06", "action": "LOCK", "ok": true, "request_no": "SPR-20261016-71D54288", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-16T13:47:20", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261016-902B490F", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-16T13:48:07", "action": "LOCK", "ok": true, "request_no": "SPR-20261016-902B490F", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-19T07:45:56", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261019-A45E2EA5", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-19T07:50:18", "action": "LOCK", "ok": true, "request_no": "SPR-20261019-A45E2EA5", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-19T09:24:41", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261019-5AA0111D", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-19T09:24:45", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261019-07971FBC", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-19T09:25:33", "action": "LOCK", "ok": true, "request_no": "SPR-20261019-5AA0111D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-19T09:25:43", "action": "LOCK", "ok": true, "request_no": "SPR-20261019-07971FBC", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-19T16:22:15", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261019-5D372B2E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-19T16:26:19", "action": "LOCK", "ok": true, "request_no": "SPR-20261019-5D372B2E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-20T07:03:27", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261020-CED08415", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-20T07:04:25", "action": "LOCK", "ok": true, "request_no": "SPR-20261020-CED08415", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-20T08:13:53", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261020-CD84BEE0", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-20T08:14:11", "action": "LOCK", "ok": true, "request_no": "SPR-20261020-CD84BEE0", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-20T10:28:30", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261020-CF0655A6", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-20T10:30:18", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261020-59516B16", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-20T10:35:48", "action": "LOCK", "ok": true, "request_no": "SPR-20261020-59516B16", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-20T13:17:19", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261020-8939F583", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-20T13:17:37", "action": "LOCK", "ok": true, "request_no": "SPR-20261020-8939F583", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-20T13:26:35", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261020-007AD9ED", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-20T13:27:47", "action": "LOCK", "ok": true, "request_no": "SPR-20261020-007AD9ED", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-20T13:41:44", "action": "LOCK", "ok": true, "request_no": "SPR-20261020-CF0655A6", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-20T14:17:39", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261020-8BF3F82D", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-20T14:18:30", "action": "LOCK", "ok": true, "request_no": "SPR-20261020-8BF3F82D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T07:35:10", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-6A59E547", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T07:35:46", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-6A59E547", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T07:38:18", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-499D9802", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T07:39:15", "action": "LOCK", "ok": false, "request_no": "SPR-20261021-499D9802", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Could not contact Arduino at http://192.168.0.187: TimeoutError: timed out"}
+{"time": "2026-10-21T07:45:36", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-DFCA273D", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T07:45:57", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-DFCA273D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T08:46:37", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-8660E519", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T08:47:45", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-8660E519", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T08:52:53", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-AE1EAAA2", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T08:53:18", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-AE1EAAA2", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T09:05:19", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-234FAC7A", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T09:06:44", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-B8CCF603", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T09:17:49", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-60B0D248", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T09:18:18", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-60B0D248", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T09:31:00", "action": "UNLOCK", "ok": false, "request_no": "SPR-20261021-B938ABD4", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Could not contact Arduino at http://192.168.0.187: TimeoutError: timed out"}
+{"time": "2026-10-21T09:33:11", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-B938ABD4", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T09:33:28", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-B8CCF603", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T09:33:30", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-234FAC7A", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T12:20:46", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-FE5D267E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T12:22:19", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-74D68C09", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T12:22:20", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-FE5D267E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T12:22:36", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-74D68C09", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T12:26:10", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-D82C7E2E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T12:27:46", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-D82C7E2E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T14:13:59", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-06F8C931", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T14:15:45", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-06F8C931", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T14:26:03", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-16C42B82", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T14:29:33", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261021-4892A16C", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-21T14:37:33", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-4892A16C", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-21T14:37:46", "action": "LOCK", "ok": true, "request_no": "SPR-20261021-16C42B82", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-22T07:37:22", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261022-E16316EF", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-22T07:41:24", "action": "LOCK", "ok": true, "request_no": "SPR-20261022-E16316EF", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-22T09:58:59", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261022-CAEC1B4F", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-22T10:00:12", "action": "LOCK", "ok": true, "request_no": "SPR-20261022-CAEC1B4F", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-22T12:06:59", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261022-3F3ACEBA", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-22T13:08:57", "action": "LOCK", "ok": true, "request_no": "SPR-20261022-3F3ACEBA", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-22T13:27:24", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261022-A01CC279", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-22T13:30:03", "action": "LOCK", "ok": true, "request_no": "SPR-20261022-A01CC279", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-23T07:28:56", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261023-F0A81F77", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-23T07:29:12", "action": "LOCK", "ok": true, "request_no": "SPR-20261023-F0A81F77", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-23T10:30:55", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261023-EE7171EF", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-23T10:32:18", "action": "LOCK", "ok": true, "request_no": "SPR-20261023-EE7171EF", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-24T07:09:30", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261024-3ADEB08E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-24T07:11:10", "action": "LOCK", "ok": true, "request_no": "SPR-20261024-3ADEB08E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-26T08:57:51", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261026-AE394E9A", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-26T09:05:43", "action": "LOCK", "ok": true, "request_no": "SPR-20261026-AE394E9A", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-26T12:46:31", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261026-4BCA3AD3", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-26T12:55:15", "action": "LOCK", "ok": true, "request_no": "SPR-20261026-4BCA3AD3", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-27T07:54:16", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261027-98343F7F", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-27T07:54:33", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261027-00BAD71C", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-27T07:59:40", "action": "LOCK", "ok": true, "request_no": "SPR-20261027-00BAD71C", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-27T07:59:43", "action": "LOCK", "ok": true, "request_no": "SPR-20261027-98343F7F", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-28T12:37:44", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261028-55900D05", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-28T12:50:08", "action": "LOCK", "ok": true, "request_no": "SPR-20261028-55900D05", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-28T12:54:28", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261028-1B27776E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-28T12:54:45", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261028-79B789B5", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-28T13:06:39", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261028-65AB4586", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-28T13:12:07", "action": "LOCK", "ok": true, "request_no": "SPR-20261028-65AB4586", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-28T13:12:09", "action": "LOCK", "ok": true, "request_no": "SPR-20261028-79B789B5", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-28T13:12:10", "action": "LOCK", "ok": true, "request_no": "SPR-20261028-1B27776E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-28T15:45:40", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261028-7B555CAA", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-28T15:53:31", "action": "LOCK", "ok": true, "request_no": "SPR-20261028-7B555CAA", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-28T16:56:24", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261028-A7EF737A", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-28T17:01:04", "action": "LOCK", "ok": true, "request_no": "SPR-20261028-A7EF737A", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-29T07:29:32", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261029-DDB1CACE", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-29T07:32:03", "action": "LOCK", "ok": true, "request_no": "SPR-20261029-DDB1CACE", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-29T07:32:20", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261029-27ABFE5E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-29T07:33:54", "action": "LOCK", "ok": true, "request_no": "SPR-20261029-27ABFE5E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-29T12:23:08", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261029-F3FEFDD2", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-29T12:33:25", "action": "LOCK", "ok": true, "request_no": "SPR-20261029-F3FEFDD2", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-29T13:08:07", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261029-C5CA1599", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-29T13:08:39", "action": "LOCK", "ok": true, "request_no": "SPR-20261029-C5CA1599", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T08:24:37", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-E793C5E1", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T08:24:54", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-9AD39803", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T08:25:21", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-B21BD967", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T08:35:15", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-9AD39803", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T08:36:46", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-B21BD967", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T08:37:32", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-E793C5E1", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T09:22:35", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-EC5CB6FE", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T09:27:13", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-EC5CB6FE", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T09:45:06", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-381746FD", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T10:11:55", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-381746FD", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T11:21:43", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-A3993A98", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T11:23:06", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-A3993A98", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T14:31:09", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-1B07A258", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T14:31:23", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-1B07A258", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T14:32:53", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-C9838395", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T14:33:20", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-C9838395", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-10-30T14:38:39", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261030-37993F19", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-10-30T14:39:58", "action": "LOCK", "ok": true, "request_no": "SPR-20261030-37993F19", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-03T14:52:57", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261103-CD5034FC", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-03T14:54:11", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261103-972C8018", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-03T14:56:00", "action": "LOCK", "ok": true, "request_no": "SPR-20261103-972C8018", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-03T14:56:04", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261103-DBD735E5", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-03T14:56:05", "action": "LOCK", "ok": true, "request_no": "SPR-20261103-CD5034FC", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-03T16:34:34", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261103-31584175", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-03T16:40:35", "action": "LOCK", "ok": true, "request_no": "SPR-20261103-31584175", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-04T07:44:25", "action": "LOCK", "ok": true, "request_no": "SPR-20261103-DBD735E5", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-04T07:44:27", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261104-4B277DF0", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-04T12:47:34", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261104-90CE9CE2", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-04T12:49:38", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261104-75CD0557", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-04T12:50:43", "action": "LOCK", "ok": true, "request_no": "SPR-20261104-75CD0557", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-04T12:50:47", "action": "LOCK", "ok": true, "request_no": "SPR-20261104-90CE9CE2", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-04T16:05:09", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261104-C6621767", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-04T16:28:30", "action": "LOCK", "ok": true, "request_no": "SPR-20261104-C6621767", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-05T10:36:59", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261105-1288081D", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-05T10:39:10", "action": "LOCK", "ok": true, "request_no": "SPR-20261105-1288081D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-06T07:44:17", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261106-E22C1B76", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-06T07:44:53", "action": "LOCK", "ok": true, "request_no": "SPR-20261106-E22C1B76", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-06T13:54:54", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261106-80A03BDD", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-06T13:56:39", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261106-1BCA74E6", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-06T13:57:39", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261106-D55014FD", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-06T13:57:50", "action": "LOCK", "ok": true, "request_no": "SPR-20261106-D55014FD", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-06T13:58:22", "action": "LOCK", "ok": true, "request_no": "SPR-20261106-1BCA74E6", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-06T13:58:33", "action": "LOCK", "ok": true, "request_no": "SPR-20261106-80A03BDD", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-06T15:05:37", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261106-7789D550", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-06T15:06:00", "action": "LOCK", "ok": true, "request_no": "SPR-20261106-7789D550", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-06T15:43:20", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261106-78DDBEEB", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-06T15:43:55", "action": "LOCK", "ok": true, "request_no": "SPR-20261106-78DDBEEB", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-07T13:17:36", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261107-D3FC76E7", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-07T13:18:36", "action": "LOCK", "ok": true, "request_no": "SPR-20261107-D3FC76E7", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-09T07:51:12", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261109-74872064", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-09T07:51:30", "action": "LOCK", "ok": true, "request_no": "SPR-20261109-74872064", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-09T08:41:54", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261109-EC4B1B36", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-09T08:42:03", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261109-E4554B43", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-09T08:48:35", "action": "LOCK", "ok": true, "request_no": "SPR-20261109-EC4B1B36", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-09T08:48:36", "action": "LOCK", "ok": true, "request_no": "SPR-20261109-E4554B43", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-09T10:19:38", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261109-B1C4CB11", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-09T10:20:22", "action": "LOCK", "ok": true, "request_no": "SPR-20261109-B1C4CB11", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-09T14:21:18", "action": "LOCK", "ok": true, "request_no": "SPR-20261104-4B277DF0", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-09T14:22:07", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261109-B32B295D", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-09T14:24:01", "action": "LOCK", "ok": true, "request_no": "SPR-20261109-B32B295D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-10T07:24:56", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261110-47D8FA3E", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-11T09:32:51", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261111-ABB44425", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-11T10:03:26", "action": "LOCK", "ok": true, "request_no": "SPR-20261111-ABB44425", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-11T14:32:39", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261111-5FF2D941", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-11T14:33:03", "action": "LOCK", "ok": true, "request_no": "SPR-20261111-5FF2D941", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-12T07:30:04", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261112-7D8512CC", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-12T07:31:15", "action": "LOCK", "ok": true, "request_no": "SPR-20261112-7D8512CC", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-12T10:15:42", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261112-F7D8B673", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-12T10:18:07", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261112-FE2940AE", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-12T10:18:58", "action": "LOCK", "ok": true, "request_no": "SPR-20261112-FE2940AE", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-12T10:19:02", "action": "LOCK", "ok": true, "request_no": "SPR-20261112-F7D8B673", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-12T10:38:28", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261112-CDC56987", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-12T10:41:07", "action": "LOCK", "ok": true, "request_no": "SPR-20261112-CDC56987", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-12T18:04:43", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261112-D6122185", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-12T18:08:07", "action": "LOCK", "ok": true, "request_no": "SPR-20261112-D6122185", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-13T07:37:12", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261113-A1A0BD8D", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-13T07:38:10", "action": "LOCK", "ok": true, "request_no": "SPR-20261113-A1A0BD8D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-13T08:54:20", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261113-F35C9ADE", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-13T08:55:12", "action": "LOCK", "ok": true, "request_no": "SPR-20261113-F35C9ADE", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-13T11:06:18", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261113-905C27AC", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-13T11:07:16", "action": "LOCK", "ok": true, "request_no": "SPR-20261113-905C27AC", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-16T07:23:56", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261116-62521EB7", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-16T07:43:26", "action": "LOCK", "ok": true, "request_no": "SPR-20261116-62521EB7", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-16T11:43:13", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261116-5D21298B", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-16T11:44:34", "action": "LOCK", "ok": true, "request_no": "SPR-20261116-5D21298B", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-16T12:04:10", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261116-A87B5CD7", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-17T11:13:57", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261117-E2DD6ADC", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-17T11:17:21", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261117-152399D4", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-17T11:17:22", "action": "LOCK", "ok": true, "request_no": "SPR-20261117-E2DD6ADC", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-17T11:17:58", "action": "LOCK", "ok": true, "request_no": "SPR-20261117-152399D4", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-17T11:20:56", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261117-6270B549", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-17T11:24:41", "action": "LOCK", "ok": true, "request_no": "SPR-20261117-6270B549", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-17T18:04:08", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261117-E84A5CB9", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-18T06:34:10", "action": "LOCK", "ok": true, "request_no": "SPR-20261116-A87B5CD7", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-18T06:34:13", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261118-4739912B", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-18T06:35:11", "action": "LOCK", "ok": true, "request_no": "SPR-20261118-4739912B", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-18T07:20:31", "action": "LOCK", "ok": true, "request_no": "SPR-20261117-E84A5CB9", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-18T16:56:42", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261118-88A5602D", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-19T08:45:19", "action": "LOCK", "ok": true, "request_no": "SPR-20261118-88A5602D", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-19T08:46:05", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261119-64993A86", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-19T08:46:23", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261119-BAD25922", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-20T13:42:28", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261120-EB67A260", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-21T07:16:52", "action": "LOCK", "ok": true, "request_no": "SPR-20261119-BAD25922", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-21T07:16:55", "action": "LOCK", "ok": true, "request_no": "SPR-20261119-64993A86", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-21T07:18:36", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261121-CABBC188", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-21T07:18:51", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261121-5D4D1DBE", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-21T07:19:27", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261121-92BB46F1", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-21T09:31:18", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261121-C54142DF", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-21T09:34:30", "action": "LOCK", "ok": true, "request_no": "SPR-20261121-C54142DF", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-21T09:34:35", "action": "LOCK", "ok": true, "request_no": "SPR-20261121-CABBC188", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-23T08:33:12", "action": "LOCK", "ok": true, "request_no": "SPR-20261121-92BB46F1", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-23T08:33:19", "action": "LOCK", "ok": true, "request_no": "SPR-20261121-5D4D1DBE", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-23T08:33:23", "action": "LOCK", "ok": true, "request_no": "SPR-20261120-EB67A260", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-23T09:09:44", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261123-3C94DC46", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-23T09:11:14", "action": "LOCK", "ok": true, "request_no": "SPR-20261123-3C94DC46", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-23T14:30:41", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261123-91EE6818", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-23T14:33:09", "action": "LOCK", "ok": true, "request_no": "SPR-20261123-91EE6818", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-24T09:04:08", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261124-2ECD81ED", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-24T09:08:37", "action": "LOCK", "ok": true, "request_no": "SPR-20261124-2ECD81ED", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-24T09:08:46", "action": "LOCK", "ok": true, "request_no": "SPR-20261110-47D8FA3E", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-24T16:22:29", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261124-4D462F7C", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-24T16:58:02", "action": "LOCK", "ok": true, "request_no": "SPR-20261124-4D462F7C", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-24T17:12:44", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261124-BE9A33B2", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-24T17:20:16", "action": "LOCK", "ok": true, "request_no": "SPR-20261124-BE9A33B2", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-25T13:51:34", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261125-4B2CC228", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-25T13:51:54", "action": "LOCK", "ok": true, "request_no": "SPR-20261125-4B2CC228", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-25T16:02:21", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261125-2BF609DD", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-25T17:57:28", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261125-E32E4D35", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-26T07:38:21", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261126-A7320768", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-26T07:45:44", "action": "LOCK", "ok": true, "request_no": "SPR-20261126-A7320768", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-26T07:46:44", "action": "LOCK", "ok": true, "request_no": "SPR-20261125-2BF609DD", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-26T07:53:36", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261126-2C13E05F", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-26T08:13:06", "action": "LOCK", "ok": true, "request_no": "SPR-20261126-2C13E05F", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-26T09:02:40", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261126-AD8EB284", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-26T09:09:01", "action": "LOCK", "ok": true, "request_no": "SPR-20261126-AD8EB284", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-26T10:15:50", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261126-71A24B75", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-26T10:19:01", "action": "LOCK", "ok": true, "request_no": "SPR-20261126-71A24B75", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-26T12:05:12", "action": "LOCK", "ok": true, "request_no": "SPR-20261125-E32E4D35", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-26T16:05:12", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261126-1BC1C8D1", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-26T16:06:04", "action": "LOCK", "ok": true, "request_no": "SPR-20261126-1BC1C8D1", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-27T07:08:28", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261127-8B439917", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-27T07:18:45", "action": "LOCK", "ok": true, "request_no": "SPR-20261127-8B439917", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-27T08:04:11", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261127-4BCE8AF6", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-27T08:04:37", "action": "LOCK", "ok": true, "request_no": "SPR-20261127-4BCE8AF6", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-27T17:09:14", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261127-94E74DBC", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-27T17:09:37", "action": "LOCK", "ok": true, "request_no": "SPR-20261127-94E74DBC", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-11-28T12:49:40", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261128-854355FC", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-11-28T12:51:21", "action": "LOCK", "ok": true, "request_no": "SPR-20261128-854355FC", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-12-01T08:13:54", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261201-53ED8B33", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-12-01T08:15:39", "action": "LOCK", "ok": true, "request_no": "SPR-20261201-53ED8B33", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-12-01T09:27:25", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261201-4BC6E0F2", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-12-01T09:28:15", "action": "LOCK", "ok": true, "request_no": "SPR-20261201-4BC6E0F2", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}
+{"time": "2026-12-02T07:26:48", "action": "UNLOCK", "ok": true, "request_no": "SPR-20261202-A1107C46", "source": "IN_APP_ENGINEER_APPROVAL", "message": "Door unlocked"}
+{"time": "2026-12-02T07:30:26", "action": "LOCK", "ok": true, "request_no": "SPR-20261202-A1107C46", "source": "REQUESTOR_RECEIPT_CONFIRMATION", "message": "Server unlock cleared"}

@@ -1,0 +1,3 @@
+SMK-PH Spare Parts Inventory Management
+Build: V54
+Change: Immediate Out of Stock and Need to Order email alerts now include a Machine used row directly after Description (showing "Not specified" when blank).
